@@ -1,0 +1,170 @@
+{
+  "timezone": "Asia/Tashkent",
+  "days": [
+    {
+      "date": "2020-05-14",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2020-06-12",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2020-06-15",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2023-09-12",
+      "threads": [
+        {
+          "topic": "Reply to 2083",
+          "messages": 1,
+          "users": 1
+        },
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2023-10-04",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-04-18",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 2,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-07-23",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 7,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-07-30",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 2,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-08-02",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 5,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-08-05",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-08-20",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 3,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-09-09",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 5,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-09-16",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 2,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-09-27",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 8,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-10-04",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "date": "2025-10-06",
+      "threads": [
+        {
+          "topic": "General",
+          "messages": 3,
+          "users": 1
+        }
+      ]
+    }
+  ]
+}
